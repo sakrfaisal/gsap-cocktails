@@ -1,12 +1,47 @@
-# React + Vite
+# Velvet Pour — Cocktails Bar Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![Live Demo](https://img.shields.io/badge/Live-GitHub%20Pages-111111?style=flat-square)](https://sakrfaisal.github.io/gsap-cocktails/)
 
-Currently, two official plugins are available:
+> Archived frontend practice project (July 2025). The live demo remains available on GitHub Pages.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![Cocktails Bar Landing Page Preview](public/readme/hero.png)
 
-## Expanding the ESLint configuration
+## Overview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Modern, responsive React landing page for a cocktail bar featuring smooth scroll-triggered animations and transitions built with **GSAP**.
+
+### Sections
+
+- **Navbar** — Responsive navigation header
+- **Hero** — Animated hero section with typography and motion effects
+- **Cocktails** — Featured drinks listing
+- **About** — Brand story and showcase
+- **Art** — Scroll-driven visual spotlight
+- **Menu** — Interactive cocktail menu carousel
+- **Footer** — Contact info, opening hours, and social links
+
+## Tech Stack
+
+- **React 19** & **Vite 7**
+- **Tailwind CSS 4**
+- **GSAP 3** & **`@gsap/react`**
+- **`react-responsive`**
+
+## Run Locally
+
+```bash
+npm ci
+npm run dev
+```
+
+To build for production:
+
+```bash
+npm run build
+```
+
+## Author
+
+- Website: [sakhr.vercel.app](https://sakhr.vercel.app/)
+- GitHub: [@sakrfaisal](https://github.com/sakrfaisal)
+- X: [@dev_sakhr](https://x.com/dev_sakhr)
